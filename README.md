@@ -35,10 +35,14 @@ A interface contém:
 ---
 
 ## 📂 Estrutura do projeto
+````
 📁 projeto-login
 ├── index.html
 ├── style.css
-└── script.js
+├── script.js            
+├── Screenshot.png            
+└── README.md
+````            
 
 ---
 
@@ -56,4 +60,4 @@ index.html
 ## 📸 Preview
 
 Interface com design moderno, animações suaves e foco em experiência do usuário.
-![screenshot](screenshot.png)
+![screenshot](https://github.com/AsmrProg-YT/Modern-Login/blob/master/screenshot.jpg?raw=true)
